@@ -1,0 +1,347 @@
+2026-01-07 14:56:16,901 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 14:59:29,830 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 16:08:03,743 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 16:51:41,254 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 17:16:41,261 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 18:09:59,142 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 18:12:00,978 - __main__ - INFO - Starting to scan music directory: D:/Melophile
+2026-01-07 18:12:00,983 - __main__ - INFO - 🎵 Total scanned 103 songs
+2026-01-07 18:15:26,170 - __main__ - DEBUG - 🔍 [DEBUG] Cleaned query: '我的祖国'
+2026-01-07 18:15:26,171 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0001最后一页ycccc', similarity=0.00
+2026-01-07 18:15:26,171 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0003赐伤洋澜一', similarity=0.00
+2026-01-07 18:15:26,172 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0004点歌的人海来阿木', similarity=0.12
+2026-01-07 18:15:26,172 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0005多年以后大欢', similarity=0.00
+2026-01-07 18:15:26,172 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0008为爱追寻周深', similarity=0.00
+2026-01-07 18:15:26,172 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0009听闻远方有你刘艺雯', similarity=0.00
+2026-01-07 18:15:26,173 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0011无人与我黄静美', similarity=0.13
+2026-01-07 18:15:26,173 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0013手心的蔷薇林俊杰&gem邓紫棋', similarity=0.09
+2026-01-07 18:15:26,173 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0015来迟戴羽彤', similarity=0.00
+2026-01-07 18:15:26,173 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0016我们说好的张靓颖', similarity=0.25
+2026-01-07 18:15:26,173 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0017没那么简单黄小琥', similarity=0.00
+2026-01-07 18:15:26,174 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0019爱的供养张杰&张靓颖', similarity=0.11
+2026-01-07 18:15:26,174 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0022放过自己庄心妍', similarity=0.00
+2026-01-07 18:15:26,175 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0023知己大欢', similarity=0.00
+2026-01-07 18:15:26,175 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0024最后的人杨小壮', similarity=0.13
+2026-01-07 18:15:26,175 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0025听悲伤的情歌苏星婕', similarity=0.12
+2026-01-07 18:15:26,176 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0027你还要我怎样薛之谦', similarity=0.12
+2026-01-07 18:15:26,176 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0028演员薛之谦', similarity=0.00
+2026-01-07 18:15:26,176 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0029年少有为李荣浩', similarity=0.00
+2026-01-07 18:15:26,177 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0030忘了没有王靖雯不胖', similarity=0.00
+2026-01-07 18:15:26,177 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0031好想抱住你程佳佳', similarity=0.00
+2026-01-07 18:15:26,178 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0035丑八怪薛之谦', similarity=0.00
+2026-01-07 18:15:26,178 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0038最痛的礼物洋澜一', similarity=0.12
+2026-01-07 18:15:26,178 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0039不愿说分手大欢', similarity=0.00
+2026-01-07 18:15:26,179 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0044不过人间海来阿木', similarity=0.00
+2026-01-07 18:15:26,179 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0045潮湿的心小阿枫', similarity=0.13
+2026-01-07 18:15:26,180 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0046爱你比爱自己多(完整版)洋澜一', similarity=0.00
+2026-01-07 18:15:26,180 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0047从前说小阿七', similarity=0.00
+2026-01-07 18:15:26,180 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0052我想要小阿七', similarity=0.14
+2026-01-07 18:15:26,181 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0054桃花诺阿yueyue', similarity=0.00
+2026-01-07 18:15:26,181 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0059我们还能不能再爱一次任夏', similarity=0.10
+2026-01-07 18:15:26,182 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='0062绅士薛之谦', similarity=0.00
+2026-01-07 18:15:26,182 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='enyamayitbe', similarity=0.00
+2026-01-07 18:15:26,183 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='matogrossothelastofthemohicans', similarity=0.00
+2026-01-07 18:15:26,183 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='secretgardensometimeswhenitrains', similarity=0.00
+2026-01-07 18:15:26,184 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='三闲散人芦苇荡大话西游片头曲(洞箫版)', similarity=0.00
+2026-01-07 18:15:26,184 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='六月天秋林160298738', similarity=0.00
+2026-01-07 18:15:26,184 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刀郎12品', similarity=0.00
+2026-01-07 18:15:26,185 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刀郎2002年的第一场雪', similarity=0.12
+2026-01-07 18:15:26,185 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刀郎翩翩', similarity=0.00
+2026-01-07 18:15:26,186 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刀郎花妖', similarity=0.00
+2026-01-07 18:15:26,186 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刀郎西海情歌', similarity=0.00
+2026-01-07 18:15:26,186 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='刘紫玲珊瑚颂', similarity=0.00
+2026-01-07 18:15:26,187 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='单依纯永不失联的爱', similarity=0.15
+2026-01-07 18:15:26,192 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='单依纯爱与痛的边缘(live)', similarity=0.11
+2026-01-07 18:15:26,193 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='吴碧霞广寒宫', similarity=0.00
+2026-01-07 18:15:26,193 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='周杰伦兰亭序', similarity=0.00
+2026-01-07 18:15:26,194 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='周杰伦青花瓷', similarity=0.00
+2026-01-07 18:15:26,194 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='周深光亮(live版)', similarity=0.00
+2026-01-07 18:15:26,194 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='墨雪光亮（戏腔片段）', similarity=0.00
+2026-01-07 18:15:26,195 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='姚乙四季歌(修复版)', similarity=0.00
+2026-01-07 18:15:26,195 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='姚璎格父亲写的散文诗', similarity=0.14
+2026-01-07 18:15:26,196 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='姚璎格送别', similarity=0.00
+2026-01-07 18:15:26,196 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='孙燕姿天黑黑', similarity=0.00
+2026-01-07 18:15:26,196 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='孙燕姿逆光', similarity=0.00
+2026-01-07 18:15:26,197 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='小曾军中绿花', similarity=0.00
+2026-01-07 18:15:26,197 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='巫娜心游太玄', similarity=0.00
+2026-01-07 18:15:26,198 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='张国荣我(mandarinversion)', similarity=0.08
+2026-01-07 18:15:26,198 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='张国荣风再起时', similarity=0.18
+2026-01-07 18:15:26,198 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='徐佳莹身骑白马', similarity=0.00
+2026-01-07 18:15:26,199 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='戴青塔娜、haya乐团寂静的天空', similarity=0.10
+2026-01-07 18:15:26,199 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='景和下雨的时候(口琴&钢琴版)', similarity=0.11
+2026-01-07 18:15:26,200 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='朴树生如夏花', similarity=0.00
+2026-01-07 18:15:26,200 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='李秋林六月天', similarity=0.00
+2026-01-07 18:15:26,200 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='杨青归来', similarity=0.00
+2026-01-07 18:15:26,201 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='杨青(2)半山听雨', similarity=0.00
+2026-01-07 18:15:26,201 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='林乙哲1921品', similarity=0.00
+2026-01-07 18:15:26,201 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='林海无羁(器乐版)', similarity=0.00
+2026-01-07 18:15:26,202 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='林海琵琶语', similarity=0.00
+2026-01-07 18:15:26,202 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='段玫梅天国的女儿', similarity=0.17
+2026-01-07 18:15:26,203 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毕力格岁月中秋(翻奏：小恩俊)', similarity=0.00
+2026-01-07 18:15:26,207 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毛不易一程山路(live)', similarity=0.00
+2026-01-07 18:15:26,207 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毛不易像我这样的人', similarity=0.31
+2026-01-07 18:15:26,208 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毛不易星语心愿(live)', similarity=0.00
+2026-01-07 18:15:26,208 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毛不易消愁', similarity=0.00
+2026-01-07 18:15:26,208 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='毛阿敏相思', similarity=0.00
+2026-01-07 18:15:26,209 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='沧海一声笑刘亮鹭160652051', similarity=0.00
+2026-01-07 18:15:26,209 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='王备禅(三埙)', similarity=0.00
+2026-01-07 18:15:26,209 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='王贰浪像鱼', similarity=0.00
+2026-01-07 18:15:26,210 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='甄妮四张机', similarity=0.00
+2026-01-07 18:15:26,210 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='痴情冢(钢琴版)林海197559875', similarity=0.00
+2026-01-07 18:15:26,211 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='罗文、甄妮铁血丹心', similarity=0.00
+2026-01-07 18:15:26,211 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='群星边疆的泉水清又甜', similarity=0.14
+2026-01-07 18:15:26,211 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='艾敏风中的遗憾(水滴纯享音乐版)', similarity=0.10
+2026-01-07 18:15:26,212 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='苏尔格岁月中秋', similarity=0.00
+2026-01-07 18:15:26,212 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='萧煌奇你是我的眼', similarity=0.33
+2026-01-07 18:15:26,212 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='董文华春天的故事', similarity=0.17
+2026-01-07 18:15:26,213 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='蔡琴渡口', similarity=0.00
+2026-01-07 18:15:26,213 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='许冠杰浪子心声', similarity=0.00
+2026-01-07 18:15:26,214 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='贾青痴情冢', similarity=0.00
+2026-01-07 18:15:26,214 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='赵闻达sometimeswhenitrains(翻奏：secretgarden)', similarity=0.00
+2026-01-07 18:15:26,214 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='赵鹏船歌', similarity=0.00
+2026-01-07 18:15:26,215 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='邸扬、许玉莲一生所爱', similarity=0.00
+2026-01-07 18:15:26,215 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='郁可唯路过人间', similarity=0.00
+2026-01-07 18:15:26,216 - __main__ - DEBUG - ✅ [DEBUG] Exact match: '我的祖国' in '郭兰英 - 我的祖国'
+2026-01-07 18:15:26,216 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='郭沁紫(live)', similarity=0.00
+2026-01-07 18:15:26,216 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='长调巴达荣贵赞歌', similarity=0.00
+2026-01-07 18:15:26,217 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='阿桑一直很安静', similarity=0.00
+2026-01-07 18:15:26,217 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='陈慧琳记事本', similarity=0.00
+2026-01-07 18:15:26,217 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='陈淑桦滚滚红尘', similarity=0.00
+2026-01-07 18:15:26,218 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='韦伦换到千般恨', similarity=0.00
+2026-01-07 18:15:26,224 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='魏如萱你啊你啊', similarity=0.00
+2026-01-07 18:15:26,224 - __main__ - DEBUG - Fuzzy match: query='我的祖国' vs song='龚一寒山僧踪', similarity=0.00
+2026-01-07 18:16:01,607 - __main__ - DEBUG - 🔍 [DEBUG] Cleaned query: '一直很安静'
+2026-01-07 18:16:01,608 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0001最后一页ycccc', similarity=0.11
+2026-01-07 18:16:01,608 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0003赐伤洋澜一', similarity=0.14
+2026-01-07 18:16:01,609 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0004点歌的人海来阿木', similarity=0.00
+2026-01-07 18:16:01,609 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0005多年以后大欢', similarity=0.00
+2026-01-07 18:16:01,609 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0008为爱追寻周深', similarity=0.00
+2026-01-07 18:16:01,610 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0009听闻远方有你刘艺雯', similarity=0.00
+2026-01-07 18:16:01,610 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0011无人与我黄静美', similarity=0.12
+2026-01-07 18:16:01,611 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0013手心的蔷薇林俊杰&gem邓紫棋', similarity=0.00
+2026-01-07 18:16:01,611 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0015来迟戴羽彤', similarity=0.00
+2026-01-07 18:16:01,612 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0016我们说好的张靓颖', similarity=0.00
+2026-01-07 18:16:01,612 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0017没那么简单黄小琥', similarity=0.00
+2026-01-07 18:16:01,612 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0019爱的供养张杰&张靓颖', similarity=0.00
+2026-01-07 18:16:01,613 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0022放过自己庄心妍', similarity=0.00
+2026-01-07 18:16:01,613 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0023知己大欢', similarity=0.00
+2026-01-07 18:16:01,614 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0024最后的人杨小壮', similarity=0.00
+2026-01-07 18:16:01,614 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0025听悲伤的情歌苏星婕', similarity=0.00
+2026-01-07 18:16:01,615 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0027你还要我怎样薛之谦', similarity=0.00
+2026-01-07 18:16:01,615 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0028演员薛之谦', similarity=0.00
+2026-01-07 18:16:01,616 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0029年少有为李荣浩', similarity=0.00
+2026-01-07 18:16:01,616 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0030忘了没有王靖雯不胖', similarity=0.00
+2026-01-07 18:16:01,616 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0031好想抱住你程佳佳', similarity=0.00
+2026-01-07 18:16:01,617 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0035丑八怪薛之谦', similarity=0.00
+2026-01-07 18:16:01,617 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0038最痛的礼物洋澜一', similarity=0.12
+2026-01-07 18:16:01,618 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0039不愿说分手大欢', similarity=0.00
+2026-01-07 18:16:01,618 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0044不过人间海来阿木', similarity=0.00
+2026-01-07 18:16:01,619 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0045潮湿的心小阿枫', similarity=0.00
+2026-01-07 18:16:01,619 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0046爱你比爱自己多(完整版)洋澜一', similarity=0.08
+2026-01-07 18:16:01,619 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0047从前说小阿七', similarity=0.00
+2026-01-07 18:16:01,620 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0052我想要小阿七', similarity=0.00
+2026-01-07 18:16:01,620 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0054桃花诺阿yueyue', similarity=0.00
+2026-01-07 18:16:01,621 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0059我们还能不能再爱一次任夏', similarity=0.10
+2026-01-07 18:16:01,621 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='0062绅士薛之谦', similarity=0.00
+2026-01-07 18:16:01,622 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='enyamayitbe', similarity=0.00
+2026-01-07 18:16:01,622 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='matogrossothelastofthemohicans', similarity=0.00
+2026-01-07 18:16:01,622 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='secretgardensometimeswhenitrains', similarity=0.00
+2026-01-07 18:16:01,626 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='三闲散人芦苇荡大话西游片头曲(洞箫版)', similarity=0.00
+2026-01-07 18:16:01,627 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='六月天秋林160298738', similarity=0.00
+2026-01-07 18:16:01,627 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刀郎12品', similarity=0.00
+2026-01-07 18:16:01,627 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刀郎2002年的第一场雪', similarity=0.12
+2026-01-07 18:16:01,628 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刀郎翩翩', similarity=0.00
+2026-01-07 18:16:01,628 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刀郎花妖', similarity=0.00
+2026-01-07 18:16:01,629 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刀郎西海情歌', similarity=0.00
+2026-01-07 18:16:01,629 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='刘紫玲珊瑚颂', similarity=0.00
+2026-01-07 18:16:01,629 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='单依纯永不失联的爱', similarity=0.00
+2026-01-07 18:16:01,630 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='单依纯爱与痛的边缘(live)', similarity=0.00
+2026-01-07 18:16:01,630 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='吴碧霞广寒宫', similarity=0.00
+2026-01-07 18:16:01,631 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='周杰伦兰亭序', similarity=0.00
+2026-01-07 18:16:01,631 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='周杰伦青花瓷', similarity=0.00
+2026-01-07 18:16:01,632 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='周深光亮(live版)', similarity=0.00
+2026-01-07 18:16:01,632 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='墨雪光亮（戏腔片段）', similarity=0.00
+2026-01-07 18:16:01,633 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='姚乙四季歌(修复版)', similarity=0.00
+2026-01-07 18:16:01,633 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='姚璎格父亲写的散文诗', similarity=0.00
+2026-01-07 18:16:01,633 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='姚璎格送别', similarity=0.00
+2026-01-07 18:16:01,634 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='孙燕姿天黑黑', similarity=0.00
+2026-01-07 18:16:01,634 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='孙燕姿逆光', similarity=0.00
+2026-01-07 18:16:01,635 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='小曾军中绿花', similarity=0.00
+2026-01-07 18:16:01,635 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='巫娜心游太玄', similarity=0.00
+2026-01-07 18:16:01,635 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='张国荣我(mandarinversion)', similarity=0.00
+2026-01-07 18:16:01,636 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='张国荣风再起时', similarity=0.00
+2026-01-07 18:16:01,636 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='徐佳莹身骑白马', similarity=0.00
+2026-01-07 18:16:01,636 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='戴青塔娜、haya乐团寂静的天空', similarity=0.10
+2026-01-07 18:16:01,637 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='景和下雨的时候(口琴&钢琴版)', similarity=0.00
+2026-01-07 18:16:01,637 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='朴树生如夏花', similarity=0.00
+2026-01-07 18:16:01,638 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='李秋林六月天', similarity=0.00
+2026-01-07 18:16:01,638 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='杨青归来', similarity=0.00
+2026-01-07 18:16:01,638 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='杨青(2)半山听雨', similarity=0.00
+2026-01-07 18:16:01,639 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='林乙哲1921品', similarity=0.00
+2026-01-07 18:16:01,641 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='林海无羁(器乐版)', similarity=0.00
+2026-01-07 18:16:01,641 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='林海琵琶语', similarity=0.00
+2026-01-07 18:16:01,642 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='段玫梅天国的女儿', similarity=0.00
+2026-01-07 18:16:01,642 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毕力格岁月中秋(翻奏：小恩俊)', similarity=0.00
+2026-01-07 18:16:01,642 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毛不易一程山路(live)', similarity=0.11
+2026-01-07 18:16:01,643 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毛不易像我这样的人', similarity=0.00
+2026-01-07 18:16:01,643 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毛不易星语心愿(live)', similarity=0.00
+2026-01-07 18:16:01,644 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毛不易消愁', similarity=0.00
+2026-01-07 18:16:01,644 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='毛阿敏相思', similarity=0.00
+2026-01-07 18:16:01,645 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='沧海一声笑刘亮鹭160652051', similarity=0.09
+2026-01-07 18:16:01,646 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='王备禅(三埙)', similarity=0.00
+2026-01-07 18:16:01,646 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='王贰浪像鱼', similarity=0.00
+2026-01-07 18:16:01,646 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='甄妮四张机', similarity=0.00
+2026-01-07 18:16:01,647 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='痴情冢(钢琴版)林海197559875', similarity=0.00
+2026-01-07 18:16:01,648 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='罗文、甄妮铁血丹心', similarity=0.00
+2026-01-07 18:16:01,648 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='群星边疆的泉水清又甜', similarity=0.00
+2026-01-07 18:16:01,649 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='艾敏风中的遗憾(水滴纯享音乐版)', similarity=0.00
+2026-01-07 18:16:01,649 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='苏尔格岁月中秋', similarity=0.00
+2026-01-07 18:16:01,650 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='萧煌奇你是我的眼', similarity=0.00
+2026-01-07 18:16:01,650 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='董文华春天的故事', similarity=0.00
+2026-01-07 18:16:01,650 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='蔡琴渡口', similarity=0.00
+2026-01-07 18:16:01,651 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='许冠杰浪子心声', similarity=0.00
+2026-01-07 18:16:01,651 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='贾青痴情冢', similarity=0.00
+2026-01-07 18:16:01,651 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='赵闻达sometimeswhenitrains(翻奏：secretgarden)', similarity=0.00
+2026-01-07 18:16:01,652 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='赵鹏船歌', similarity=0.00
+2026-01-07 18:16:01,652 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='邸扬、许玉莲一生所爱', similarity=0.13
+2026-01-07 18:16:01,653 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='郁可唯路过人间', similarity=0.00
+2026-01-07 18:16:01,653 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='郭兰英我的祖国', similarity=0.00
+2026-01-07 18:16:01,653 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='郭沁紫(live)', similarity=0.00
+2026-01-07 18:16:01,654 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='长调巴达荣贵赞歌', similarity=0.00
+2026-01-07 18:16:01,654 - __main__ - DEBUG - ✅ [DEBUG] Exact match: '一直很安静' in '阿桑 - 一直很安静'
+2026-01-07 18:16:01,654 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='陈慧琳记事本', similarity=0.00
+2026-01-07 18:16:01,655 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='陈淑桦滚滚红尘', similarity=0.00
+2026-01-07 18:16:01,657 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='韦伦换到千般恨', similarity=0.00
+2026-01-07 18:16:01,657 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='魏如萱你啊你啊', similarity=0.00
+2026-01-07 18:16:01,658 - __main__ - DEBUG - Fuzzy match: query='一直很安静' vs song='龚一寒山僧踪', similarity=0.18
+2026-01-07 18:32:16,475 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 18:32:16,480 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 18:32:43,647 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 18:33:35,454 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 18:38:51,796 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 18:38:51,801 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 18:41:21,997 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 18:41:46,247 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 22:27:46,487 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 22:27:46,496 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 22:28:49,386 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 22:28:49,396 - __main__ - ERROR - ffmpeg转换异常: [WinError 2] 系统找不到指定的文件。
+2026-01-07 22:30:11,282 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 22:30:11,290 - __main__ - ERROR - ffmpeg转换异常: [WinError 2] 系统找不到指定的文件。
+2026-01-07 23:28:59,686 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 23:28:59,711 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 23:37:13,719 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 23:37:13,725 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 23:39:05,910 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 23:42:32,070 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-07 23:42:32,074 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-07 23:47:02,398 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-07 23:49:05,671 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:01:48,356 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:02:48,227 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:13:22,116 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:14:05,203 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:21:02,827 - __main__ - WARNING - 未找到匹配的歌曲: 存前说
+2026-01-08 00:21:35,946 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:22:06,398 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:31:06,261 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:31:58,280 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:32:27,769 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 00:55:59,192 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 00:55:59,200 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 00:56:30,003 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 01:25:03,681 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 01:25:03,686 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 01:26:44,852 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 01:27:25,770 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 01:50:45,173 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 01:50:45,181 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 02:00:42,511 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 02:00:42,516 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 02:11:33,566 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:12:15,640 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:20:14,754 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:22:02,103 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:33:57,257 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:40:54,128 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 02:40:54,132 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 02:42:52,378 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:44:17,481 - __main__ - WARNING - 未找到匹配的歌曲: 最痛的领悟
+2026-01-08 02:44:45,682 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:50:03,511 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 02:55:52,802 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:10:14,968 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:11:28,533 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:18:03,399 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:23:13,930 - __main__ - WARNING - 未找到匹配的歌曲: 小说
+2026-01-08 03:23:34,870 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:32:24,125 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:46:14,653 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:56:23,925 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 03:57:28,963 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:04:44,257 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:13:09,212 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:25:58,302 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:37:00,457 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:46:17,437 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:52:32,019 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 04:54:43,048 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 04:54:43,054 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 05:05:11,275 - __main__ - WARNING - 未找到匹配的歌曲: 音乐多年以后
+2026-01-08 05:05:42,347 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-08 05:57:43,321 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 05:57:43,327 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 06:21:14,409 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 06:21:14,414 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 06:21:23,699 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 06:21:23,704 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 14:21:53,959 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 14:21:54,048 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 16:16:47,433 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 16:16:47,455 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 17:05:50,027 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-08 17:05:50,034 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-08 18:15:15,834 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 00:29:14,924 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 00:29:14,947 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 00:29:37,648 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 00:54:12,302 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 01:03:06,419 - __main__ - WARNING - 未找到匹配的歌曲: 先期吧
+2026-01-09 01:03:57,790 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 01:56:49,918 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 01:57:36,420 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 02:30:39,636 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 02:33:54,367 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 03:11:52,857 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 03:12:44,100 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 03:12:44,110 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 03:13:36,479 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 03:51:35,695 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 03:51:35,701 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 03:55:56,916 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 03:55:56,922 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 03:57:58,099 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:03:50,635 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 04:03:50,640 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 04:04:53,659 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:12:21,526 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 04:12:21,531 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 04:17:50,034 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:18:26,154 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:22:58,045 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 04:22:58,050 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 04:23:35,414 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:23:56,871 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:24:36,457 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:30:57,482 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:31:17,646 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:43:01,661 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 04:55:51,142 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:02:57,296 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:14:23,598 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:23:55,203 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:30:38,048 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:31:29,746 - __main__ - INFO - 扫描音乐目录: D:/Melophile
+2026-01-09 05:31:29,751 - __main__ - INFO - 扫描完成，共 103 首歌曲
+2026-01-09 05:31:52,596 - __main__ - INFO - 找到 1 首匹配的歌曲
+2026-01-09 05:33:35,988 - __main__ - INFO - 找到 1 首匹配的歌曲

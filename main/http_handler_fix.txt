@@ -1,0 +1,43 @@
+                    // 创建数据缓冲区
+                    auto opus_data = std::make_shared<std::vector<uint8_t>>();
+                    int total_read = 0;
+
+                    auto http_event_handler = [this, opus_data, &total_read](esp_http_client_event_t *evt) -> esp_err_t {
+                        switch(evt->event_id) {
+                            case HTTP_EVENT_ERROR:
+                                ESP_LOGI(TAG, "HTTP_EVENT_ERROR");
+                                break;
+                            case HTTP_EVENT_ON_CONNECTED:
+                                ESP_LOGI(TAG, "HTTP_EVENT_ON_CONNECTED");
+                                break;
+                            case HTTP_EVENT_HEADER_SENT:
+                                ESP_LOGI(TAG, "HTTP_EVENT_HEADER_SENT");
+                                break;
+                            case HTTP_EVENT_ON_HEADER:
+                                ESP_LOGI(TAG, "HTTP_EVENT_ON_HEADER, key=%s, value=%s",
+                                    evt->header_key, evt->header_value);
+                                break;
+                            case HTTP_EVENT_ON_DATA:
+                                ESP_LOGI(TAG, "HTTP_EVENT_ON_DATA, len=%d", evt->data_len);
+                                // 收集数据
+                                if (evt->data_len > 0) {
+                                    size_t old_size = opus_data->size();
+                                    opus_data->resize(old_size + evt->data_len);
+                                    memcpy(opus_data->data() + old_size, evt->data, evt->data_len);
+                                    total_read += evt->data_len;
+                                    ESP_LOGD(TAG, "已收集: %d bytes", total_read);
+                                }
+                                break;
+                            case HTTP_EVENT_ON_FINISH:
+                                ESP_LOGI(TAG, "HTTP_EVENT_ON_FINISH");
+                                ESP_LOGI(TAG, "总共收集了 %d bytes opus数据", total_read);
+                                break;
+                            case HTTP_EVENT_DISCONNECTED:
+                                ESP_LOGI(TAG, "HTTP_EVENT_DISCONNECTED");
+                                break;
+                            case HTTP_EVENT_REDIRECT:
+                                ESP_LOGI(TAG, "HTTP_EVENT_REDIRECT");
+                                break;
+                        }
+                        return ESP_OK;
+                    };
